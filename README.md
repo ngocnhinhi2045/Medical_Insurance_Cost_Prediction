@@ -62,6 +62,6 @@ Mô hình Random Forest tốt nhất được dùng để tích hợp vào ứng
 ├── data/
 │   └── medical_insurance.csv    
 ├── notebooks/
-│   └── Nhom3.ipynb          # File source code chính (Data Processing & EDA & Training Models)
+│   └── Preprocessing &EDA & Training Models.ipynb          # File source code chính (Data Processing & EDA & Training Models)
 ├── assets/                  # Hình ảnh minh họa 
 └── README.md
