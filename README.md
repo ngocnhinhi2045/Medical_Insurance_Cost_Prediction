@@ -8,8 +8,6 @@
 ## 📌 Giới thiệu dự án
 Dự án ứng dụng các thuật toán Học máy (Machine Learning) để phân tích và dự đoán chi phí bảo hiểm y tế cá nhân dựa trên các đặc điểm nhân khẩu học và tình trạng sức khỏe. Mục tiêu của dự án là xây dựng một công cụ dự đoán nhanh chóng, hỗ trợ các công ty bảo hiểm đưa ra báo giá tự động và giúp người dùng ước tính được khoản chi phí y tế tiềm năng của mình để có kế hoạch tài chính phù hợp.
 
-**Thành viên thực hiện - Nhóm 3:**
-
 ## 🗃️ Mô tả bộ dữ liệu (Dataset Description)
 Bộ dữ liệu `medical_insurance.csv` chứa thông tin nhân khẩu học và chỉ số sức khỏe cá nhân được sử dụng để huấn luyện mô hình bao gồm các thuộc tính sau:
 
